@@ -38,25 +38,29 @@ My focus is on shipping maintainable, production-ready applications with attenti
 
 ### Featured Projects
 
-**[LendSwift](https://lendswift.netlify.app/)** — Multi-step loan application platform  
+**Siraye** — Production SaaS task management platform  
+Full-stack task manager with Google OAuth + JWT, email verification, reminders, in-app + browser notifications, admin analytics, rate limiting, and daily PostgreSQL backups.  
+`Django` `DRF` `React` `PostgreSQL` `Celery` `Redis` `Supabase` `Docker`
+
+**YunMall** — AI-powered e-commerce platform  
+Complete online store with semantic AI search, personalized recommendations, real-time shopping assistant, multi-currency & multi-language (incl. RTL), theming, cart/checkout, order tracking, reviews, and admin analytics.  
+`Next.js` `TypeScript` `Prisma` `Tailwind` `Zustand` `Socket.io` `AI/LLM`
+
+**CampusCrush** — University social discovery platform  
+Privacy-first campus app with secret crush vault (HMAC hashed), discovery feeds, weekly mixer, leaderboards, realtime chat, Telegram notifications, and PostgreSQL RLS — engineered for near-zero infrastructure cost.  
+`Next.js` `Hono` `PostgreSQL` `Supabase` `Turborepo` `TypeScript` `PWA`
+
+**LendSwift** — Multi-step loan application platform  
 Production-grade 8-step form with real-time validation, document upload, e-signature, auto-save, and pre-approval flow.  
 `React` `Vite` `React Hook Form` `Zod` `Tailwind` `Cypress`  
 [Live Demo](https://lendswift.netlify.app/) · [Repo](https://github.com/Zewotr/lendswift)
 
-**[WorldWise](https://zworldwise.vercel.app/)** — Travel tracker  
+**WorldWise** — Travel tracker  
 Auth, protected routes, and personal city management with notes and details.  
 `React` `Context API` `React Router` `Vite`  
 [Live Demo](https://zworldwise.vercel.app/) · [Repo](https://github.com/Zewotr/worldwise)
 
-**[ITMMS](https://github.com/Zewotr/Itmms)** — Municipality management system  
-Role-based system for citizens, admins, workers, and plan executives with full workflow support.  
-`PHP` `MySQL`
-
-**[ReelGuard](https://github.com/Zewotr/realguard)** — Intentional media library  
-Offline-first Android app with native playback limits, SQLite, and custom Kotlin modules.  
-`React Native` `Expo` `TypeScript` `SQLite` `Kotlin`
-
-> More work on my [portfolio](https://zewotr.vercel.app) and across GitHub.
+> More projects on my [portfolio](https://zewotr.vercel.app) and across GitHub.
 
 ---
 
@@ -66,10 +70,10 @@ Offline-first Android app with native playback limits, SQLite, and custom Kotlin
 React · Next.js · TypeScript · Tailwind CSS · Chakra UI · Redux · React Query · React Hook Form · Vite
 
 **Backend & Data**  
-Node.js · Express · FastAPI · Django · Prisma · PostgreSQL · MySQL · MongoDB · Redis · Supabase · Firebase
+Node.js · Express · Django · DRF · Hono · Prisma · PostgreSQL · MySQL · MongoDB · Redis · Supabase · Firebase · Celery
 
 **DevOps & Tools**  
-Docker · AWS · Vercel · Netlify · GitHub Actions · Cypress · Jest · Git
+Docker · AWS · Vercel · Netlify · GitHub Actions · Cypress · Jest · Turborepo · Git
 
 ---
 
