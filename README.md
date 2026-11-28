@@ -36,6 +36,38 @@ I care about clean code, solid system design, and delivering real value through 
 - Clean architecture and maintainable codebases
 - Deploying production-ready applications
 
+## Featured Projects
+
+### 🏦 LendSwift — Multi-Step Loan Application Platform
+Production-grade 8-step loan application system with real-time validation, conditional fields, document upload + compression, e-signature, auto-save/resume, and pre-approval summary.
+
+- **Tech:** React, Vite, React Hook Form, Zod, Tailwind CSS, Cypress
+- **Highlights:** 27 E2E tests, WCAG accessibility (Lighthouse 92), encrypted localStorage auto-save, fully responsive
+- **Live:** [lendswift.netlify.app](https://lendswift.netlify.app/) · [Repo](https://github.com/Zewotr/lendswift)
+
+### 🌍 WorldWise — Travel Tracker
+Full-stack style travel companion where users can register/login, protect routes, and manage a personal list of visited cities with notes and details.
+
+- **Tech:** React, Vite, Context API, React Router, localStorage persistence
+- **Highlights:** Auth flow, protected dashboard, city CRUD, responsive multi-page layout
+- **Live:** [zworldwise.vercel.app](https://zworldwise.vercel.app/) · [Repo](https://github.com/Zewotr/worldwise)
+
+### 🏙️ ITMMS — Municipality Management System
+Complete town municipality management system with role-based access for citizens, admins, workers, and plan executives.
+
+- **Tech:** PHP, MySQL, custom authentication & workflows
+- **Highlights:** Multi-role system, database-driven workflows, real municipal use case
+- **Repo:** [github.com/Zewotr/Itmms](https://github.com/Zewotr/Itmms)
+
+### 🎮 ReelGuard — Intentional Media Library
+Offline-first Android media library and player that enforces daily viewing limits with native playback controls, SQLite persistence, and custom Kotlin modules.
+
+- **Tech:** React Native, Expo, TypeScript, SQLite, custom Android (Kotlin/Media3) modules
+- **Highlights:** Strict offline architecture, native watchdog enforcement, rich domain logic
+- **Repo:** [github.com/Zewotr/realguard](https://github.com/Zewotr/realguard)
+
+> More projects (SaaS task managers, e-commerce platforms, clinic systems, and portfolio work) are available on my [portfolio](https://zewotr.vercel.app) and GitHub.
+
 ## Tech Stack
 
 | Category | Technologies |
