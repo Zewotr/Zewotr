@@ -66,14 +66,14 @@ Auth, protected routes, and personal city management with notes and details.
 
 ### Tech Stack
 
-**Frontend**  
-React · Next.js · TypeScript · Tailwind CSS · Chakra UI · Redux · React Query · React Hook Form · Vite
-
-**Backend & Data**  
-Node.js · Express · Django · DRF · Hono · Prisma · PostgreSQL · MySQL · MongoDB · Redis · Supabase · Firebase · Celery
-
-**DevOps & Tools**  
-Docker · AWS · Vercel · Netlify · GitHub Actions · Cypress · Jest · Turborepo · Git
+| Category | Technologies |
+| --- | --- |
+| **Languages** | JavaScript, TypeScript, Python, Java, PHP, C++, Bash |
+| **Frontend** | React, Next.js, Tailwind CSS, Chakra UI, Radix UI, Redux, React Router, React Query, React Hook Form, Zustand, Bootstrap, Styled Components, Vite |
+| **Backend & Data** | Node.js, Express.js, Django, Django REST, Hono, FastAPI, Flask, Laravel, Prisma, PostgreSQL, MySQL, MongoDB, Redis, Supabase, Firebase, Celery |
+| **DevOps & Cloud** | Docker, Kubernetes, Terraform, Ansible, Jenkins, Nginx, AWS, Google Cloud, Cloudflare, Vercel, Netlify, Render, DigitalOcean, Heroku, GitHub Actions, GitLab CI, Turborepo |
+| **Testing & Tools** | Cypress, Jest, Vitest, Testing Library, Postman, Insomnia, npm, pnpm, Bun, Git, GitHub, GitLab |
+| **Design & Data** | Canva, Chart.js, Pandas, NumPy, Matplotlib, scikit-learn, TensorFlow, Keras, PyTorch |
 
 ---
 
