@@ -3,9 +3,9 @@
 </p>
 
 <h1 align="center">Hello, I'm Zewotr 👋</h1>
-<p align="center"><strong>Software Engineering Student · Full-Stack Developer</strong></p>
+<p align="center"><strong>Full-Stack Developer</strong></p>
 <p align="center">
-  Final-year SWE student building end-to-end web products with strong attention to architecture, APIs, and polished user experience.
+  Building polished, production-ready web applications end-to-end — from clean architecture and robust APIs to modern, responsive user interfaces.
 </p>
 
 <p align="center">
@@ -16,25 +16,25 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=500&color=3F3F3F&center=true&vCenter=true&width=520&lines=React+%7C+Next.js+%7C+Node.js;Prisma+%7C+PostgreSQL+%7C+APIs;Open+Source+%7C+Dev+Tools+%7C+Fintech" alt="Technologies and interests" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=500&color=3F3F3F&center=true&vCenter=true&width=520&lines=React+%7C+Next.js+%7C+Node.js;Prisma+%7C+PostgreSQL+%7C+APIs;Full-Stack+Web+Apps+%7C+Clean+Architecture" alt="Technologies and interests" />
 </p>
 
 ---
 
 ## About Me
 
-I'm a software engineering student entering my final year, focused on building complete full-stack applications from database design to production-ready interfaces. Alongside my SWE degree, I'm also pursuing a weekend BA in Management, which helps me connect technical decisions with product and business outcomes.
+I'm a full-stack developer focused on building complete web products that are scalable, maintainable, and enjoyable to use. I take projects from database design and API architecture all the way to polished frontends and deployment.
 
-I'm currently learning DevOps and React Native while deepening my work in software architecture and system design.
+I care about clean code, solid system design, and delivering real value through well-crafted websites and web applications.
 
-## Focus Areas
+## What I Do Best
 
-- End-to-end full-stack application development
-- API design and integration for real-world products
-- Database-backed systems and data modeling
-- Software architecture and system design thinking
-- Clean, modern UI/UX implementation
-- Open-source, developer tools, and fintech-oriented projects
+- **Full-stack website & web app development** — end-to-end delivery
+- API design, integration, and backend architecture
+- Database modeling and data-driven features
+- Modern, responsive UI/UX with attention to detail
+- Clean architecture and maintainable codebases
+- Deploying production-ready applications
 
 ## Tech Stack
 
@@ -61,10 +61,9 @@ I'm currently learning DevOps and React Native while deepening my work in softwa
 - GitHub: [github.com/Zewotr](https://github.com/Zewotr)
 - Support: [Buy Me a Coffee](https://buymeacoffee.com/Zewotr)
 
-
 ---
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/Zewotr) 
+## 💰 You can help me by Donating
+[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/Zewotr)
 
- Thank you for visiting my profile!
+Thank you for visiting my profile!
