@@ -14,6 +14,7 @@ from database design and APIs to polished, responsive interfaces.
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Django](https://img.shields.io/badge/Django-38B2AC?style=for-the-badge&logo=django&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -40,15 +41,17 @@ My focus is on shipping maintainable, production-ready applications with attenti
 
 **Siraye** — Production SaaS task management platform  
 Full-stack task manager with Google OAuth + JWT, email verification, reminders, in-app + browser notifications, admin analytics, rate limiting, and daily PostgreSQL backups.  
-`Django` `DRF` `React` `PostgreSQL` `Celery` `Redis` `Supabase` `Docker`
+`Django` `DRF` `React` `PostgreSQL` `Celery` `Redis` `Supabase` `Docker`  
+[Live Demo](https://siraye.vercel.app/) · [Repo](https://github.com/Zewotr/Siraye)
 
 **YunMall** — AI-powered e-commerce platform  
 Complete online store with semantic AI search, personalized recommendations, real-time shopping assistant, multi-currency & multi-language (incl. RTL), theming, cart/checkout, order tracking, reviews, and admin analytics.  
-`Next.js` `TypeScript` `Prisma` `Tailwind` `Zustand` `Socket.io` `AI/LLM`
+`Next.js` `TypeScript` `Prisma` `Tailwind` `Zustand` `Socket.io` `AI/LLM`  
+[Live Demo](https://yunmall.vercel.app/) · [Repo](https://github.com/Zewotr/yunmall)
 
-**CampusCrush** — University social discovery platform  
+**CampusCrush** — University social discovery platform  (On development)
 Privacy-first campus app with secret crush vault (HMAC hashed), discovery feeds, weekly mixer, leaderboards, realtime chat, Telegram notifications, and PostgreSQL RLS — engineered for near-zero infrastructure cost.  
-`Next.js` `Hono` `PostgreSQL` `Supabase` `Turborepo` `TypeScript` `PWA`
+`Next.js` `Hono` `PostgreSQL` `Supabase` `Turborepo` `TypeScript` `PWA` 
 
 **LendSwift** — Multi-step loan application platform  
 Production-grade 8-step form with real-time validation, document upload, e-signature, auto-save, and pre-approval flow.  
@@ -59,6 +62,12 @@ Production-grade 8-step form with real-time validation, document upload, e-signa
 Auth, protected routes, and personal city management with notes and details.  
 `React` `Context API` `React Router` `Vite`  
 [Live Demo](https://zworldwise.vercel.app/) · [Repo](https://github.com/Zewotr/worldwise)
+
+**zpizza** - Pizza Delivery web
+
+**Zeetcode** — Leetcode style platform for developers
+
+**DeepStudy** - Focus based EdTech platform
 
 > More projects on my [portfolio](https://zewotr.vercel.app) and across GitHub.
 
